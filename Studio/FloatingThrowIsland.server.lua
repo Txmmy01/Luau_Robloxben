@@ -273,7 +273,7 @@ for _, data in ipairs(boardData) do
     model.Parent = folders.Leaderboards
     local board = block(model, "WoodenLeaderboardFrame", data.x, TOP_Y + 9, -64, 15, 17, 2, C.wood, Enum.Material.WoodPlanks)
     local screen = block(model, "LeaderboardDisplay", data.x, TOP_Y + 9.2, -62.85, 13.2, 14.8, 0.35, C.dark, Enum.Material.Slate)
-    labelOnPart(screen, data.title .. "\n\n1. ---\n2. ---\n3. ---", C.gold, Enum.NormalId.Front)
+    labelOnPart(screen, data.title .. "\n\n1. ---\n2. ---\n3. ---", C.gold, Enum.NormalId.Back)
     for _, px in ipairs({data.x - 6, data.x + 6}) do
         block(model, "BoardLeg", px, TOP_Y + 2.5, -64, 1.4, 8, 1.4, C.wood, Enum.Material.Wood)
     end
@@ -296,7 +296,7 @@ local function makeShop(name, center, roofColor, signText)
         stripePart.CanCollide = false
     end
     local sign = block(model, "ShopSign", x, TOP_Y + 5, z - 4.8, 10, 3, 0.6, C.dark, Enum.Material.SmoothPlastic)
-    labelOnPart(sign, signText, C.gold, Enum.NormalId.Front)
+    labelOnPart(sign, signText, C.gold, Enum.NormalId.Back)
     local promptPart = block(model, "ShopInteraction", x, TOP_Y + 4.1, z, 2, 1, 2, C.gold, Enum.Material.Neon)
     promptPart.Transparency = 1
     promptPart.CanCollide = false
